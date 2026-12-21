@@ -1,9 +1,9 @@
 <!-- ==================== HEADER ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC8DD,50:FFD6E8,100:CDE7FF&height=210&section=header&text=Ringo0115&fontSize=64&fontColor=8A4B6E&animation=fadeIn&desc=%F0%9F%8C%B8%20stay%20cute%20%C2%B7%20stay%20curious%20%F0%9F%8C%B8&descSize=20&descAlignY=70" alt="header" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC8DD,50:FFD6E8,100:CDE7FF&height=210&section=header&text=Ringo0115&fontSize=64&fontColor=8A4B6E&animation=fadeIn&desc=AI%20Agent%20%C2%B7%20Open%20Source%20%C2%B7%20Local%20First&descSize=18&descAlignY=70" alt="header" width="100%" />
 
   <a href="https://github.com/Ringo0115">
-    <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=24&pause=1200&color=FF7EB6&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Ringo0115+%F0%9F%8C%B8;Cute+codes+%26+soft+dreams+%E2%98%81%EF%B8%8F;Building+keeper+%F0%9F%A7%B8;Stay+cute%2C+stay+curious+%E2%9C%A8" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=24&pause=1200&color=FF7EB6&center=true&vCenter=true&width=640&lines=Hi%2C+I%27m+Ringo0115;AI+Agent+%C2%B7+Java+Backend;Building+keeper;Open+Source+%26+Local+First" alt="Typing SVG" />
   </a>
 
   <p>
@@ -13,42 +13,42 @@
 </div>
 
 <!-- ==================== ABOUT ==================== -->
-## 🍓 About Me
+## About Me
 
 <table>
   <tr>
     <td valign="top" width="55%">
-      <h3>🧸 正在造的小世界</h3>
+      <h3>正在做</h3>
       <p>
         <a href="https://github.com/Ringo0115/project-keeper"><b>keeper</b></a> —— 给 AI Coding Agent 的
         <b>项目记忆层 + 本地工作台</b>。<br/>
-        把项目状态、决策和踩坑经验存成软乎乎又 Git 友好的 Markdown，<br/>
-        换会话、换模型、换 Agent，都不会失忆～ 🌙
+        把项目状态、决策和踩坑经验存成 Git 友好的 Markdown，<br/>
+        换会话、换模型、换 Agent 都能接着做。
       </p>
       <a href="https://github.com/Ringo0115/project-keeper">
         <img src="https://img.shields.io/badge/Explore%20keeper-FF6FA5?style=for-the-badge&logo=github&logoColor=white&labelColor=FFB3C7" alt="Explore keeper" />
       </a>
     </td>
     <td valign="top" width="45%">
-      <h3>🌷 关于我</h3>
+      <h3>关于我</h3>
       <ul>
-        <li>🍰 沉迷可爱又好用的小工具</li>
-        <li>🧩 喜欢 MCP、Agent 记忆和本地优先</li>
-        <li>☕ Java 后端 &amp; 🤖 AI 应用双线进阶</li>
-        <li>💌 欢迎 Issue、PR 和一切脑洞</li>
+        <li>关注 MCP、Agent 记忆与本地优先工具</li>
+        <li>Java 后端 &amp; AI 应用方向</li>
+        <li>平时也会做点小工具和开源</li>
+        <li>欢迎 Issue、PR 和交流</li>
       </ul>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <i>“保持可爱，保持好奇，慢慢变厉害～” 🌸</i>
+  <i>“把上下文留在代码库里，而不是丢在一次次对话里。”</i>
 </p>
 
 <p align="center">✿ ─── ⋆｡°✩ ─── ✿</p>
 
 <!-- ==================== TECH STACK ==================== -->
-## 🧰 Tech Stack
+## Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,ts,java,spring,fastapi,react,docker,git,github,linux,vscode&theme=light&perline=11" alt="Tech stack" />
@@ -66,9 +66,9 @@
 <p align="center">✿ ─── ⋆｡°✩ ─── ✿</p>
 
 <!-- ==================== FEATURED PROJECT ==================== -->
-## 🎀 Featured Project
+## Featured Project
 
-<h3 align="center">🧸 keeper — 给 AI Coding Agent 的项目记忆层</h3>
+<h3 align="center">keeper — 给 AI Coding Agent 的项目记忆层</h3>
 
 <p align="center">
   项目级的持久化记忆 + 本地工作台：支持 MCP 挂进 Claude Code / Codex，<br/>
@@ -95,7 +95,7 @@
 <p align="center">✿ ─── ⋆｡°✩ ─── ✿</p>
 
 <!-- ==================== GITHUB STATS ==================== -->
-## 🌸 GitHub Garden
+## GitHub Stats
 
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ringo0115&show_icons=true&rank_icon=github&hide_border=false&border_color=FFD6E8&border_radius=16&bg_color=FFF9FB&title_color=FF6FA5&text_color=6B4F5C&icon_color=FFA5C3" alt="GitHub stats" />
@@ -109,7 +109,7 @@
 <p align="center">✿ ─── ⋆｡°✩ ─── ✿</p>
 
 <!-- ==================== SNAKE ==================== -->
-## 🐍 Little Snake
+## Contribution Snake
 
 <div align="center">
   <picture>
@@ -121,9 +121,9 @@
 
 <!-- ==================== FOOTER ==================== -->
 <p align="center">
-  ⭐ If <a href="https://github.com/Ringo0115/project-keeper"><b>keeper</b></a> sparks something, a star would make my day! 💕
+  If <a href="https://github.com/Ringo0115/project-keeper"><b>keeper</b></a> is useful to you, a star is appreciated.
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:CDE7FF,50:FFD6E8,100:FFC8DD&height=130&section=footer&text=%E2%99%A1%20thanks%20for%20visiting%20%E2%99%A1&fontSize=18&fontColor=8A4B6E&animation=fadeIn" alt="footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:CDE7FF,50:FFD6E8,100:FFC8DD&height=130&section=footer&animation=fadeIn" alt="footer" width="100%" />
 </div>
