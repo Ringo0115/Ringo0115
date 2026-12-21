@@ -98,7 +98,7 @@
 ## GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ringo0115&show_icons=true&rank_icon=github&hide_border=false&border_color=FFD6E8&border_radius=16&bg_color=FFF9FB&title_color=FF6FA5&text_color=6B4F5C&icon_color=FFA5C3" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ringo0115&show_icons=true&rank_icon=github&hide=contribs&hide_border=false&border_color=FFD6E8&border_radius=16&bg_color=FFF9FB&title_color=FF6FA5&text_color=6B4F5C&icon_color=FFA5C3" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ringo0115&layout=compact&langs_count=8&hide_border=false&border_color=FFD6E8&border_radius=16&bg_color=FFF9FB&title_color=FF6FA5&text_color=6B4F5C" alt="Top languages" />
 </div>
 
