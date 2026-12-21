@@ -20,8 +20,8 @@ jobs:
         with:
           github_user_name: Ringo0115
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=%23FF8FAB&color_dots=%23FFF5F9,%23FFE3EE,%23FFC8DD,%23FF9EBB,%23FF7EB6
+            dist/github-snake-dark.svg?color_snake=%23FFB3D1&color_dots=%232A1E2E,%234A2E47,%237A3E6B,%23C4509A,%23FF8FAB
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
